@@ -1,0 +1,14 @@
+{
+  "mode": "read-only",
+  "placeholders": [],
+  "duplicateMappings": [],
+  "candidateJiraTests": [],
+  "zephyrCasesWithoutMatchingAutomation": [],
+  "executionUpdateProposals": [],
+  "summary": {
+    "normalizedTests": 0,
+    "mappedTests": 0,
+    "placeholderCount": 0,
+    "duplicateMappingCount": 0
+  }
+}

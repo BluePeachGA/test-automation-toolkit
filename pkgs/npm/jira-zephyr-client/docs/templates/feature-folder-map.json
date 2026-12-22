@@ -1,0 +1,10 @@
+{
+  "JIRA-QA-123": {
+    "folder": "Feature / Checkout",
+    "testCaseIds": ["QA-T123"]
+  },
+  "JIRA-QA-124": {
+    "folder": "Feature / Search",
+    "testCaseIds": ["QA-T124"]
+  }
+}

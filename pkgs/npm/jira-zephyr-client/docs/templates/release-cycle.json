@@ -1,0 +1,9 @@
+{
+  "projectKey": "QA",
+  "projectId": 10000,
+  "versionId": 10001,
+  "cycleName": "Release 2026-12",
+  "folderName": "Regression",
+  "jql": "project = QA AND fixVersion = '2026-12'",
+  "dryRun": true
+}

@@ -1,0 +1,8 @@
+{
+  "cycleId": "100",
+  "folderId": "200",
+  "results": [
+    { "jiraId": "QA-123", "status": "PASS", "durationMs": 1200 },
+    { "jiraId": "QA-124", "status": "FAIL", "durationMs": 2400, "error": "Example failure" }
+  ]
+}

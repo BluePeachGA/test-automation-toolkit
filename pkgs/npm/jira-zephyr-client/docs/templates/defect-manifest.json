@@ -1,0 +1,12 @@
+{
+  "id": "DEF-001",
+  "summary": "Example defect",
+  "projectKey": "QA",
+  "issueType": "Bug",
+  "parentKey": "QA-123",
+  "labels": ["automation", "defect-DEF-001"],
+  "customFields": {},
+  "descriptionFile": "description.md",
+  "evidenceFiles": ["playwright-trace.zip"],
+  "linkType": "Relates"
+}

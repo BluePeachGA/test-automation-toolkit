@@ -1,0 +1,25 @@
+{
+  "name": "@bluepeach/azure-auth-token-client",
+  "version": "0.1.0",
+  "description": "Reusable TypeScript client for Azure Entra ID access tokens used by APIM-fronted test automation.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BluePeachGA/test-automation-toolkit.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE", "examples"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepare": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "@azure/identity": "^4.13.0" },
+  "devDependencies": { "@types/node": "^22.10.2", "typescript": "^5.7.2" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "keywords": ["azure", "entra-id", "aad", "apim", "authentication", "token", "test-automation"]
+}

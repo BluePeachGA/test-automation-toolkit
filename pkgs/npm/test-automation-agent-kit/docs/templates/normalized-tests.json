@@ -1,0 +1,16 @@
+{
+  "tests": [
+    {
+      "name": "createTestUser",
+      "source": "test/spec/testuser.e2e.js",
+      "jiraId": "",
+      "framework": "other",
+      "status": "pass",
+      "durationMs": 1200
+    }
+  ],
+  "zephyrScope": {
+    "projectKey": "QA",
+    "cycleId": 100
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@bluepeach/test-automation-agent-kit",
+  "version": "0.1.0",
+  "description": "Framework-neutral, opt-in tools for AI-assisted test traceability.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BluePeachGA/test-automation-toolkit.git"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "docs", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepare": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^22.10.2", "typescript": "^5.7.2" },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" },
+  "keywords": ["test-automation", "traceability", "jira", "zephyr", "playwright", "selenium", "webdriverio"]
+}
